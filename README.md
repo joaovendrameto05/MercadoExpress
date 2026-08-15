@@ -402,5 +402,3 @@ A estrutura interna pode variar de acordo com a organização das classes e paco
 
 O projeto tem como objetivo aplicar conceitos de desenvolvimento de APIs RESTful utilizando Java e Spring Boot, trabalhando com persistência de dados, operações CRUD, integração com Oracle Database e implementação do nível mais avançado do modelo de maturidade REST de Richardson por meio do HATEOAS.
 
-**Gabriel Ambrósio**
-RM 556552
